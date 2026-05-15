@@ -1,0 +1,7 @@
+# GK POPS — YOLOv5 detection dataset
+path: D:/gatekeeper_projects/dillion/yolo_data_dillion_annotated
+train: images/train
+val:   images/val
+
+nc: 3
+names: ['person', 'empty_cart', 'non_empty_cart']

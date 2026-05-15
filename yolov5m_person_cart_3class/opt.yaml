@@ -1,0 +1,73 @@
+weights: /home/tytr/gk_projects/yolov5_pretrained_models/yolov5m.pt
+cfg: ''
+data: /data/gk_projects/yolo_data_dillion_annotated/dataset.yaml
+hyp:
+  lr0: 0.001
+  lrf: 0.01
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 2.0
+  warmup_momentum: 0.8
+  warmup_bias_lr: 0.1
+  box: 0.05
+  cls: 0.5
+  cls_pw: 1.0
+  obj: 1.0
+  obj_pw: 1.0
+  iou_t: 0.2
+  anchor_t: 4.0
+  fl_gamma: 0.0
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  degrees: 10.0
+  translate: 0.1
+  scale: 0.5
+  shear: 2.0
+  perspective: 0.0005
+  flipud: 0.1
+  fliplr: 0.5
+  mosaic: 1.0
+  mixup: 0.1
+  copy_paste: 0.1
+  close_mosaic: 15
+epochs: 50
+batch_size: 64
+imgsz: 640
+rect: false
+resume: false
+nosave: false
+noval: false
+noautoanchor: false
+noplots: false
+evolve: null
+evolve_population: data/hyps
+resume_evolve: null
+bucket: ''
+cache: null
+image_weights: false
+device: '0'
+multi_scale: false
+single_cls: false
+optimizer: SGD
+sync_bn: false
+workers: 8
+project: /data/gk_projects/runs/detect
+name: yolov5m_person_cart_3class
+exist_ok: false
+quad: false
+cos_lr: true
+label_smoothing: 0.0
+patience: 20
+freeze:
+- 0
+save_period: -1
+seed: 0
+local_rank: -1
+entity: null
+upload_dataset: false
+bbox_interval: -1
+artifact_alias: latest
+ndjson_console: false
+ndjson_file: false
+save_dir: /data/gk_projects/runs/detect/yolov5m_person_cart_3class
